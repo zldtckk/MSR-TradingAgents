@@ -1,0 +1,3 @@
+{"tick": 3, "oid": "apex-3-ETH-PERP", "instrument": "ETH-PERP", "side": "sell", "price": "2500.0", "quantity": "13.333333333333334", "timestamp_ms": 1778005264641, "fee": "0.0", "pnl": "0.0", "strategy": "apex", "meta": "entry:pulse_immediate"}
+{"tick": 3, "oid": "apex-3-SOL-PERP", "instrument": "SOL-PERP", "side": "sell", "price": "100.0", "quantity": "333.33333333333337", "timestamp_ms": 1778005264642, "fee": "0.0", "pnl": "0.0", "strategy": "apex", "meta": "entry:pulse_immediate"}
+{"tick": 3, "oid": "apex-3-LINK-PERP", "instrument": "LINK-PERP", "side": "sell", "price": "15.0", "quantity": "2222.222222222222", "timestamp_ms": 1778005264642, "fee": "0.0", "pnl": "0.0", "strategy": "apex", "meta": "entry:pulse_immediate"}

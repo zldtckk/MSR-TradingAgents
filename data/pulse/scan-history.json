@@ -1,0 +1,1149 @@
+[
+  {
+    "scan_time_ms": 1778005141099,
+    "signals": [],
+    "snapshots": [
+      {
+        "asset": "BTC",
+        "timestamp_ms": 1778005141099,
+        "open_interest": 50769350.28,
+        "volume_24h": 98609059.72,
+        "funding_rate": -3.9e-05,
+        "mark_price": 50000.0
+      },
+      {
+        "asset": "ETH",
+        "timestamp_ms": 1778005141099,
+        "open_interest": 47222584.15,
+        "volume_24h": 1000000.0,
+        "funding_rate": 0.000117,
+        "mark_price": 2500.0
+      },
+      {
+        "asset": "SOL",
+        "timestamp_ms": 1778005141099,
+        "open_interest": 14132325.59,
+        "volume_24h": 1000000.0,
+        "funding_rate": 0.000108,
+        "mark_price": 100.0
+      },
+      {
+        "asset": "DOGE",
+        "timestamp_ms": 1778005141099,
+        "open_interest": 46798598.44,
+        "volume_24h": 50068857.14,
+        "funding_rate": -0.000164,
+        "mark_price": 0.15
+      },
+      {
+        "asset": "ARB",
+        "timestamp_ms": 1778005141099,
+        "open_interest": 14420719.26,
+        "volume_24h": 78026370.3,
+        "funding_rate": -0.000364,
+        "mark_price": 1.18
+      },
+      {
+        "asset": "OP",
+        "timestamp_ms": 1778005141099,
+        "open_interest": 18392872.59,
+        "volume_24h": 61249833.71,
+        "funding_rate": -0.000101,
+        "mark_price": 2.46
+      },
+      {
+        "asset": "AVAX",
+        "timestamp_ms": 1778005141099,
+        "open_interest": 45339727.06,
+        "volume_24h": 19744991.5,
+        "funding_rate": 0.000495,
+        "mark_price": 34.63
+      },
+      {
+        "asset": "MATIC",
+        "timestamp_ms": 1778005141099,
+        "open_interest": 42308958.68,
+        "volume_24h": 44686013.33,
+        "funding_rate": -3.8e-05,
+        "mark_price": 0.79
+      },
+      {
+        "asset": "LINK",
+        "timestamp_ms": 1778005141099,
+        "open_interest": 49862601.51,
+        "volume_24h": 1000000.0,
+        "funding_rate": 0.000288,
+        "mark_price": 15.0
+      },
+      {
+        "asset": "UNI",
+        "timestamp_ms": 1778005141099,
+        "open_interest": 13774370.09,
+        "volume_24h": 67131807.37,
+        "funding_rate": 0.000319,
+        "mark_price": 7.14
+      },
+      {
+        "asset": "AAVE",
+        "timestamp_ms": 1778005141099,
+        "open_interest": 5170327.06,
+        "volume_24h": 23870525.01,
+        "funding_rate": 4.5e-05,
+        "mark_price": 101.08
+      },
+      {
+        "asset": "CRV",
+        "timestamp_ms": 1778005141099,
+        "open_interest": 5185905.19,
+        "volume_24h": 37648412.86,
+        "funding_rate": -5.4e-05,
+        "mark_price": 0.5
+      },
+      {
+        "asset": "MKR",
+        "timestamp_ms": 1778005141099,
+        "open_interest": 16316044.03,
+        "volume_24h": 27842516.44,
+        "funding_rate": 0.000226,
+        "mark_price": 1505.47
+      },
+      {
+        "asset": "SNX",
+        "timestamp_ms": 1778005141099,
+        "open_interest": 29892010.69,
+        "volume_24h": 17300992.55,
+        "funding_rate": -3e-06,
+        "mark_price": 3.02
+      },
+      {
+        "asset": "COMP",
+        "timestamp_ms": 1778005141099,
+        "open_interest": 30069597.79,
+        "volume_24h": 34531621.93,
+        "funding_rate": 0.000282,
+        "mark_price": 49.48
+      }
+    ],
+    "stats": {
+      "total_assets": 15,
+      "qualifying": 15,
+      "signals_detected": 0,
+      "has_baseline": false,
+      "history_depth": 0,
+      "scan_duration_ms": 0
+    }
+  },
+  {
+    "scan_time_ms": 1778005202866,
+    "signals": [],
+    "snapshots": [
+      {
+        "asset": "BTC",
+        "timestamp_ms": 1778005202866,
+        "open_interest": 51788560.7,
+        "volume_24h": 100332823.36,
+        "funding_rate": 9.3e-05,
+        "mark_price": 50000.0
+      },
+      {
+        "asset": "ETH",
+        "timestamp_ms": 1778005202866,
+        "open_interest": 53336397.16,
+        "volume_24h": 1000000.0,
+        "funding_rate": 0.000197,
+        "mark_price": 2500.0
+      },
+      {
+        "asset": "SOL",
+        "timestamp_ms": 1778005202866,
+        "open_interest": 16192656.36,
+        "volume_24h": 1000000.0,
+        "funding_rate": 0.000272,
+        "mark_price": 100.0
+      },
+      {
+        "asset": "DOGE",
+        "timestamp_ms": 1778005202866,
+        "open_interest": 45888074.45,
+        "volume_24h": 54757846.15,
+        "funding_rate": 0.000388,
+        "mark_price": 0.15
+      },
+      {
+        "asset": "ARB",
+        "timestamp_ms": 1778005202866,
+        "open_interest": 14512105.59,
+        "volume_24h": 77057627.07,
+        "funding_rate": 0.000162,
+        "mark_price": 1.21
+      },
+      {
+        "asset": "OP",
+        "timestamp_ms": 1778005202866,
+        "open_interest": 18313198.65,
+        "volume_24h": 70274701.95,
+        "funding_rate": 0.000322,
+        "mark_price": 2.51
+      },
+      {
+        "asset": "AVAX",
+        "timestamp_ms": 1778005202866,
+        "open_interest": 44999180.58,
+        "volume_24h": 15975289.8,
+        "funding_rate": 0.000203,
+        "mark_price": 34.88
+      },
+      {
+        "asset": "MATIC",
+        "timestamp_ms": 1778005202866,
+        "open_interest": 41489881.3,
+        "volume_24h": 45385200.28,
+        "funding_rate": -0.00028,
+        "mark_price": 0.8
+      },
+      {
+        "asset": "LINK",
+        "timestamp_ms": 1778005202866,
+        "open_interest": 56334711.08,
+        "volume_24h": 1000000.0,
+        "funding_rate": 0.000278,
+        "mark_price": 15.0
+      },
+      {
+        "asset": "UNI",
+        "timestamp_ms": 1778005202866,
+        "open_interest": 13663623.58,
+        "volume_24h": 78485343.71,
+        "funding_rate": -0.000262,
+        "mark_price": 6.96
+      },
+      {
+        "asset": "AAVE",
+        "timestamp_ms": 1778005202866,
+        "open_interest": 5106672.51,
+        "volume_24h": 28328755.4,
+        "funding_rate": -0.000134,
+        "mark_price": 101.92
+      },
+      {
+        "asset": "CRV",
+        "timestamp_ms": 1778005202866,
+        "open_interest": 5271981.29,
+        "volume_24h": 33435563.97,
+        "funding_rate": 0.000362,
+        "mark_price": 0.49
+      },
+      {
+        "asset": "MKR",
+        "timestamp_ms": 1778005202866,
+        "open_interest": 16317212.12,
+        "volume_24h": 30932771.35,
+        "funding_rate": 0.000237,
+        "mark_price": 1500.31
+      },
+      {
+        "asset": "SNX",
+        "timestamp_ms": 1778005202866,
+        "open_interest": 29659481.83,
+        "volume_24h": 16589709.55,
+        "funding_rate": -0.000399,
+        "mark_price": 2.95
+      },
+      {
+        "asset": "COMP",
+        "timestamp_ms": 1778005202866,
+        "open_interest": 30554958.55,
+        "volume_24h": 35823506.41,
+        "funding_rate": -4.3e-05,
+        "mark_price": 50.25
+      }
+    ],
+    "stats": {
+      "total_assets": 15,
+      "qualifying": 15,
+      "signals_detected": 0,
+      "has_baseline": false,
+      "history_depth": 1,
+      "scan_duration_ms": 0
+    }
+  },
+  {
+    "scan_time_ms": 1778005264637,
+    "signals": [
+      {
+        "asset": "ETH",
+        "signal_type": "IMMEDIATE_MOVER",
+        "direction": "SHORT",
+        "confidence": 100.0,
+        "oi_delta_pct": 19.31,
+        "volume_surge_ratio": 8.47,
+        "funding_shift": 0,
+        "price_change_pct": -6.25,
+        "details": {
+          "oi_signal": true,
+          "vol_signal": true,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 50279490.66,
+          "mark_price": 2500.0,
+          "volume_24h": 1000000.0
+        },
+        "is_erratic": false,
+        "signal_tier": 2
+      },
+      {
+        "asset": "SOL",
+        "signal_type": "IMMEDIATE_MOVER",
+        "direction": "SHORT",
+        "confidence": 100.0,
+        "oi_delta_pct": 17.98,
+        "volume_surge_ratio": 5.77,
+        "funding_shift": 0,
+        "price_change_pct": -6.59,
+        "details": {
+          "oi_signal": true,
+          "vol_signal": true,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 15162490.97,
+          "mark_price": 100.0,
+          "volume_24h": 1000000.0
+        },
+        "is_erratic": false,
+        "signal_tier": 2
+      },
+      {
+        "asset": "LINK",
+        "signal_type": "IMMEDIATE_MOVER",
+        "direction": "SHORT",
+        "confidence": 100.0,
+        "oi_delta_pct": 21.11,
+        "volume_surge_ratio": 6.05,
+        "funding_shift": 0,
+        "price_change_pct": -99.44,
+        "details": {
+          "oi_signal": true,
+          "vol_signal": true,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 53098656.3,
+          "mark_price": 15.0,
+          "volume_24h": 1000000.0
+        },
+        "is_erratic": false,
+        "signal_tier": 2
+      },
+      {
+        "asset": "BTC",
+        "signal_type": "OI_BREAKOUT",
+        "direction": "LONG",
+        "confidence": 60.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0,
+        "price_change_pct": 1.95,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 51278955.49,
+          "mark_price": 50000.0,
+          "volume_24h": 98913157.44
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "DOGE",
+        "signal_type": "OI_BREAKOUT",
+        "direction": "LONG",
+        "confidence": 60.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0,
+        "price_change_pct": -99.99,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 46343336.45,
+          "mark_price": 0.15,
+          "volume_24h": 45618901.86
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "ARB",
+        "signal_type": "OI_BREAKOUT",
+        "direction": "LONG",
+        "confidence": 60.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0,
+        "price_change_pct": -99.95,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 14466412.43,
+          "mark_price": 1.22,
+          "volume_24h": 88487459.08
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "OP",
+        "signal_type": "OI_BREAKOUT",
+        "direction": "LONG",
+        "confidence": 60.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0,
+        "price_change_pct": -99.89,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 18353035.62,
+          "mark_price": 2.54,
+          "volume_24h": 74797496.63
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "CRV",
+        "signal_type": "OI_BREAKOUT",
+        "direction": "LONG",
+        "confidence": 60.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0,
+        "price_change_pct": -99.98,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 5228943.24,
+          "mark_price": 0.5,
+          "volume_24h": 28803658.55
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "MKR",
+        "signal_type": "OI_BREAKOUT",
+        "direction": "LONG",
+        "confidence": 60.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0,
+        "price_change_pct": -34.74,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 16316628.07,
+          "mark_price": 1523.79,
+          "volume_24h": 33467430.63
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "SNX",
+        "signal_type": "OI_BREAKOUT",
+        "direction": "SHORT",
+        "confidence": 60.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0,
+        "price_change_pct": -99.87,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 29775746.26,
+          "mark_price": 2.98,
+          "volume_24h": 18189937.14
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "COMP",
+        "signal_type": "OI_BREAKOUT",
+        "direction": "LONG",
+        "confidence": 60.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0,
+        "price_change_pct": -97.82,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 30312278.17,
+          "mark_price": 50.55,
+          "volume_24h": 34138397.0
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "AVAX",
+        "signal_type": "FUNDING_FLIP",
+        "direction": "LONG",
+        "confidence": 50.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0.000183,
+        "price_change_pct": -98.46,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": true,
+          "breakout_signal": true,
+          "oi_baseline": 45169453.82,
+          "mark_price": 34.64,
+          "volume_24h": 18459873.8
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "MATIC",
+        "signal_type": "FUNDING_FLIP",
+        "direction": "LONG",
+        "confidence": 50.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0.000716,
+        "price_change_pct": -99.97,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": true,
+          "breakout_signal": true,
+          "oi_baseline": 41899419.99,
+          "mark_price": 0.78,
+          "volume_24h": 45997520.95
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "UNI",
+        "signal_type": "FUNDING_FLIP",
+        "direction": "LONG",
+        "confidence": 50.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0.000344,
+        "price_change_pct": -99.71,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": true,
+          "breakout_signal": true,
+          "oi_baseline": 13718996.84,
+          "mark_price": 7.0,
+          "volume_24h": 80679922.07
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "AAVE",
+        "signal_type": "FUNDING_FLIP",
+        "direction": "SHORT",
+        "confidence": 50.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": -0.000228,
+        "price_change_pct": -95.54,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": true,
+          "breakout_signal": true,
+          "oi_baseline": 5138499.79,
+          "mark_price": 101.73,
+          "volume_24h": 32969676.62
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      }
+    ],
+    "snapshots": [
+      {
+        "asset": "BTC",
+        "timestamp_ms": 1778005264637,
+        "open_interest": 53183677.98,
+        "volume_24h": 98913157.44,
+        "funding_rate": 0.000109,
+        "mark_price": 50000.0
+      },
+      {
+        "asset": "ETH",
+        "timestamp_ms": 1778005264637,
+        "open_interest": 59988872.15,
+        "volume_24h": 1000000.0,
+        "funding_rate": 0.000139,
+        "mark_price": 2500.0
+      },
+      {
+        "asset": "SOL",
+        "timestamp_ms": 1778005264637,
+        "open_interest": 17888856.79,
+        "volume_24h": 1000000.0,
+        "funding_rate": 0.000163,
+        "mark_price": 100.0
+      },
+      {
+        "asset": "DOGE",
+        "timestamp_ms": 1778005264637,
+        "open_interest": 45468381.73,
+        "volume_24h": 45618901.86,
+        "funding_rate": 0.000418,
+        "mark_price": 0.15
+      },
+      {
+        "asset": "ARB",
+        "timestamp_ms": 1778005264637,
+        "open_interest": 14296013.14,
+        "volume_24h": 88487459.08,
+        "funding_rate": 8.3e-05,
+        "mark_price": 1.22
+      },
+      {
+        "asset": "OP",
+        "timestamp_ms": 1778005264637,
+        "open_interest": 18469595.46,
+        "volume_24h": 74797496.63,
+        "funding_rate": 0.000209,
+        "mark_price": 2.54
+      },
+      {
+        "asset": "AVAX",
+        "timestamp_ms": 1778005264637,
+        "open_interest": 44643193.9,
+        "volume_24h": 18459873.8,
+        "funding_rate": 0.000386,
+        "mark_price": 34.64
+      },
+      {
+        "asset": "MATIC",
+        "timestamp_ms": 1778005264637,
+        "open_interest": 42230174.27,
+        "volume_24h": 45997520.95,
+        "funding_rate": 0.000436,
+        "mark_price": 0.78
+      },
+      {
+        "asset": "LINK",
+        "timestamp_ms": 1778005264637,
+        "open_interest": 64308023.21,
+        "volume_24h": 1000000.0,
+        "funding_rate": 0.0002,
+        "mark_price": 15.0
+      },
+      {
+        "asset": "UNI",
+        "timestamp_ms": 1778005264637,
+        "open_interest": 13864782.86,
+        "volume_24h": 80679922.07,
+        "funding_rate": 8.2e-05,
+        "mark_price": 7.0
+      },
+      {
+        "asset": "AAVE",
+        "timestamp_ms": 1778005264637,
+        "open_interest": 5028535.08,
+        "volume_24h": 32969676.62,
+        "funding_rate": -0.000362,
+        "mark_price": 101.73
+      },
+      {
+        "asset": "CRV",
+        "timestamp_ms": 1778005264637,
+        "open_interest": 5185363.99,
+        "volume_24h": 28803658.55,
+        "funding_rate": 0.000304,
+        "mark_price": 0.5
+      },
+      {
+        "asset": "MKR",
+        "timestamp_ms": 1778005264637,
+        "open_interest": 16346508.4,
+        "volume_24h": 33467430.63,
+        "funding_rate": 0.000215,
+        "mark_price": 1523.79
+      },
+      {
+        "asset": "SNX",
+        "timestamp_ms": 1778005264637,
+        "open_interest": 29141600.61,
+        "volume_24h": 18189937.14,
+        "funding_rate": -0.000465,
+        "mark_price": 2.98
+      },
+      {
+        "asset": "COMP",
+        "timestamp_ms": 1778005264637,
+        "open_interest": 30706907.32,
+        "volume_24h": 34138397.0,
+        "funding_rate": 5e-06,
+        "mark_price": 50.55
+      }
+    ],
+    "stats": {
+      "total_assets": 15,
+      "qualifying": 15,
+      "signals_detected": 15,
+      "has_baseline": true,
+      "history_depth": 2,
+      "scan_duration_ms": 1
+    }
+  },
+  {
+    "scan_time_ms": 1778005326410,
+    "signals": [
+      {
+        "asset": "ETH",
+        "signal_type": "IMMEDIATE_MOVER",
+        "direction": "SHORT",
+        "confidence": 100.0,
+        "oi_delta_pct": 25.55,
+        "volume_surge_ratio": 6.47,
+        "funding_shift": 0,
+        "price_change_pct": -6.14,
+        "details": {
+          "oi_signal": true,
+          "vol_signal": true,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 53515951.15,
+          "mark_price": 2500.0,
+          "volume_24h": 1000000.0
+        },
+        "is_erratic": false,
+        "signal_tier": 2
+      },
+      {
+        "asset": "SOL",
+        "signal_type": "IMMEDIATE_MOVER",
+        "direction": "SHORT",
+        "confidence": 100.0,
+        "oi_delta_pct": 27.33,
+        "volume_surge_ratio": 5.74,
+        "funding_shift": 0,
+        "price_change_pct": -5.8,
+        "details": {
+          "oi_signal": true,
+          "vol_signal": true,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 16071279.58,
+          "mark_price": 100.0,
+          "volume_24h": 1000000.0
+        },
+        "is_erratic": false,
+        "signal_tier": 2
+      },
+      {
+        "asset": "LINK",
+        "signal_type": "IMMEDIATE_MOVER",
+        "direction": "SHORT",
+        "confidence": 100.0,
+        "oi_delta_pct": 29.75,
+        "volume_surge_ratio": 6.21,
+        "funding_shift": 0,
+        "price_change_pct": -99.44,
+        "details": {
+          "oi_signal": true,
+          "vol_signal": true,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 56835111.93,
+          "mark_price": 15.0,
+          "volume_24h": 1000000.0
+        },
+        "is_erratic": false,
+        "signal_tier": 2
+      },
+      {
+        "asset": "DOGE",
+        "signal_type": "OI_BREAKOUT",
+        "direction": "LONG",
+        "confidence": 60.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0,
+        "price_change_pct": -99.99,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 46051684.87,
+          "mark_price": 0.15,
+          "volume_24h": 42451976.71
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "ARB",
+        "signal_type": "OI_BREAKOUT",
+        "direction": "LONG",
+        "confidence": 60.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0,
+        "price_change_pct": -99.95,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 14409612.66,
+          "mark_price": 1.21,
+          "volume_24h": 72577920.43
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "AAVE",
+        "signal_type": "OI_BREAKOUT",
+        "direction": "SHORT",
+        "confidence": 60.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0,
+        "price_change_pct": -95.69,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 5101844.88,
+          "mark_price": 101.23,
+          "volume_24h": 27661918.23
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "SNX",
+        "signal_type": "OI_BREAKOUT",
+        "direction": "SHORT",
+        "confidence": 60.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0,
+        "price_change_pct": -99.87,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": false,
+          "breakout_signal": true,
+          "oi_baseline": 29564364.38,
+          "mark_price": 2.99,
+          "volume_24h": 20511431.56
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "OP",
+        "signal_type": "FUNDING_FLIP",
+        "direction": "SHORT",
+        "confidence": 50.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": -0.000547,
+        "price_change_pct": -99.89,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": true,
+          "breakout_signal": true,
+          "oi_baseline": 18391888.9,
+          "mark_price": 2.53,
+          "volume_24h": 60911135.77
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "AVAX",
+        "signal_type": "FUNDING_FLIP",
+        "direction": "SHORT",
+        "confidence": 50.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": -0.00064,
+        "price_change_pct": -98.31,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": true,
+          "breakout_signal": true,
+          "oi_baseline": 44994033.85,
+          "mark_price": 35.5,
+          "volume_24h": 16980709.68
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "MATIC",
+        "signal_type": "FUNDING_FLIP",
+        "direction": "SHORT",
+        "confidence": 50.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": -0.000483,
+        "price_change_pct": -99.97,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": true,
+          "breakout_signal": true,
+          "oi_baseline": 42009671.42,
+          "mark_price": 0.81,
+          "volume_24h": 42266583.1
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "UNI",
+        "signal_type": "FUNDING_FLIP",
+        "direction": "LONG",
+        "confidence": 50.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0.000227,
+        "price_change_pct": -99.71,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": true,
+          "breakout_signal": true,
+          "oi_baseline": 13767592.18,
+          "mark_price": 7.01,
+          "volume_24h": 80330634.76
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "CRV",
+        "signal_type": "FUNDING_FLIP",
+        "direction": "SHORT",
+        "confidence": 50.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": -0.000328,
+        "price_change_pct": -99.98,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": true,
+          "breakout_signal": true,
+          "oi_baseline": 5214416.82,
+          "mark_price": 0.5,
+          "volume_24h": 25237232.21
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "MKR",
+        "signal_type": "FUNDING_FLIP",
+        "direction": "SHORT",
+        "confidence": 50.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": -0.000226,
+        "price_change_pct": -35.71,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": true,
+          "breakout_signal": true,
+          "oi_baseline": 16326588.18,
+          "mark_price": 1479.44,
+          "volume_24h": 32156548.51
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      },
+      {
+        "asset": "COMP",
+        "signal_type": "FUNDING_FLIP",
+        "direction": "LONG",
+        "confidence": 50.0,
+        "oi_delta_pct": 0,
+        "volume_surge_ratio": 0,
+        "funding_shift": 0.000423,
+        "price_change_pct": -97.79,
+        "details": {
+          "oi_signal": false,
+          "vol_signal": false,
+          "funding_signal": true,
+          "breakout_signal": true,
+          "oi_baseline": 30443821.22,
+          "mark_price": 50.95,
+          "volume_24h": 39357135.71
+        },
+        "is_erratic": false,
+        "signal_tier": 0
+      }
+    ],
+    "snapshots": [
+      {
+        "asset": "BTC",
+        "timestamp_ms": 1778005326410,
+        "open_interest": 54443054.63,
+        "volume_24h": 100673902.04,
+        "funding_rate": 6.8e-05,
+        "mark_price": 50000.0
+      },
+      {
+        "asset": "ETH",
+        "timestamp_ms": 1778005326410,
+        "open_interest": 67189752.21,
+        "volume_24h": 1000000.0,
+        "funding_rate": 0.000194,
+        "mark_price": 2500.0
+      },
+      {
+        "asset": "SOL",
+        "timestamp_ms": 1778005326410,
+        "open_interest": 20463406.82,
+        "volume_24h": 1000000.0,
+        "funding_rate": 0.000122,
+        "mark_price": 100.0
+      },
+      {
+        "asset": "DOGE",
+        "timestamp_ms": 1778005326410,
+        "open_interest": 44731301.14,
+        "volume_24h": 42451976.71,
+        "funding_rate": 0.000105,
+        "mark_price": 0.15
+      },
+      {
+        "asset": "ARB",
+        "timestamp_ms": 1778005326410,
+        "open_interest": 14338111.48,
+        "volume_24h": 72577920.43,
+        "funding_rate": 1.5e-05,
+        "mark_price": 1.21
+      },
+      {
+        "asset": "OP",
+        "timestamp_ms": 1778005326410,
+        "open_interest": 18760947.55,
+        "volume_24h": 60911135.77,
+        "funding_rate": -0.000338,
+        "mark_price": 2.53
+      },
+      {
+        "asset": "AVAX",
+        "timestamp_ms": 1778005326410,
+        "open_interest": 44468733.91,
+        "volume_24h": 16980709.68,
+        "funding_rate": -0.000254,
+        "mark_price": 35.5
+      },
+      {
+        "asset": "MATIC",
+        "timestamp_ms": 1778005326410,
+        "open_interest": 42682865.97,
+        "volume_24h": 42266583.1,
+        "funding_rate": -4.7e-05,
+        "mark_price": 0.81
+      },
+      {
+        "asset": "LINK",
+        "timestamp_ms": 1778005326410,
+        "open_interest": 73740949.04,
+        "volume_24h": 1000000.0,
+        "funding_rate": 0.000185,
+        "mark_price": 15.0
+      },
+      {
+        "asset": "UNI",
+        "timestamp_ms": 1778005326410,
+        "open_interest": 13646462.4,
+        "volume_24h": 80330634.76,
+        "funding_rate": 0.000309,
+        "mark_price": 7.01
+      },
+      {
+        "asset": "AAVE",
+        "timestamp_ms": 1778005326410,
+        "open_interest": 4936982.75,
+        "volume_24h": 27661918.23,
+        "funding_rate": -0.000498,
+        "mark_price": 101.23
+      },
+      {
+        "asset": "CRV",
+        "timestamp_ms": 1778005326410,
+        "open_interest": 5225957.39,
+        "volume_24h": 25237232.21,
+        "funding_rate": -2.4e-05,
+        "mark_price": 0.5
+      },
+      {
+        "asset": "MKR",
+        "timestamp_ms": 1778005326410,
+        "open_interest": 16119048.08,
+        "volume_24h": 32156548.51,
+        "funding_rate": -1.1e-05,
+        "mark_price": 1479.44
+      },
+      {
+        "asset": "SNX",
+        "timestamp_ms": 1778005326410,
+        "open_interest": 29218269.97,
+        "volume_24h": 20511431.56,
+        "funding_rate": -0.000142,
+        "mark_price": 2.99
+      },
+      {
+        "asset": "COMP",
+        "timestamp_ms": 1778005326410,
+        "open_interest": 30265836.58,
+        "volume_24h": 39357135.71,
+        "funding_rate": 0.000428,
+        "mark_price": 50.95
+      }
+    ],
+    "stats": {
+      "total_assets": 15,
+      "qualifying": 15,
+      "signals_detected": 14,
+      "has_baseline": true,
+      "history_depth": 3,
+      "scan_duration_ms": 0
+    }
+  }
+]

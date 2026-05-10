@@ -1,0 +1,49 @@
+# Secrets
+.env
+*.pem
+*.key
+tushare_token.txt
+*_token.txt
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# Runtime
+.hydra.lock
+*.lock
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# FMZ strategies reference (nested repo)
+fmz_strategies/
+
+# Trading data (large)
+data/qlib_data/
+data/*.zip
+data/*.rar
+data/crypto_data/
+data/us_data/
+
+# MLflow
+mlruns/
+
+# Temporary
+%TEMP%*
+result.json
+all_stocks.json
